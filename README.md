@@ -20,6 +20,7 @@ Tác giả: **Nguyễn Hữu Phúc** (CadHayVN.com). Bấm vào tên để mở,
 | Civil 3D | [HP-MCP-Civil3D-vn](https://github.com/PHUCAK-81GL/HP-MCP-Civil3D-vn) (thử nghiệm) | |
 | MS Project | [HP-MCP-MSProject-vn](https://github.com/PHUCAK-81GL/HP-MCP-MSProject-vn) (thử nghiệm) | |
 | Excel | [HP-MCP-Excel-vn](https://github.com/PHUCAK-81GL/HP-MCP-Excel-vn) | |
+| Dự toán | | [HP-skill-dutoan-VN](https://github.com/PHUCAK-81GL/HP-skill-dutoan-VN) (cần bộ DUTOAN-TDT được cấp riêng) |
 | CFS | [hp-mcp-cfs](https://github.com/PHUCAK-81GL/hp-mcp-cfs) | |
 | MISA SME | [hp-mcp-misa](https://github.com/PHUCAK-81GL/hp-mcp-misa) | |
 | Zalo | [zalo-agent](https://github.com/PHUCAK-81GL/zalo-agent) (bản sửa đổi từ dự án mã mở của Vu Van Hai, giấy phép MIT) | |
