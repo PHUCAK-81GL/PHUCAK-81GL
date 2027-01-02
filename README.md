@@ -9,7 +9,7 @@ Tác giả: **Nguyễn Hữu Phúc** (CadHayVN.com). Bấm vào tên để mở,
 |---|---|---|
 | AutoCAD | [HP-MCP-Autocad](https://github.com/PHUCAK-81GL/HP-MCP-Autocad), [HP-Antigravity-Autocad-vn](https://github.com/PHUCAK-81GL/HP-Antigravity-Autocad-vn) | [HP-Skill-Autocad-VN](https://github.com/PHUCAK-81GL/HP-Skill-Autocad-VN) |
 | Revit | [HP-MCP-Revit-vn](https://github.com/PHUCAK-81GL/HP-MCP-Revit-vn) | [HP-skill-revit-VN](https://github.com/PHUCAK-81GL/HP-skill-revit-VN) |
-| SketchUp | [HP-MCP-Sketchup-vn](https://github.com/PHUCAK-81GL/HP-MCP-Sketchup-vn) | |
+| SketchUp | [HP-MCP-Sketchup-vn](https://github.com/PHUCAK-81GL/HP-MCP-Sketchup-vn) | [HP-skill-Sketchup-VN](https://github.com/PHUCAK-81GL/HP-skill-Sketchup-VN) |
 | 3ds Max | [HP-MCP-3DSMax-vn](https://github.com/PHUCAK-81GL/HP-MCP-3DSMax-vn) | [HP-skill-3DSMax-VN](https://github.com/PHUCAK-81GL/HP-skill-3DSMax-VN) |
 | Blender | [HP-MCP-Blender](https://github.com/PHUCAK-81GL/HP-MCP-Blender) | |
 | Tekla | [HP-MCP-Tekla-vn](https://github.com/PHUCAK-81GL/HP-MCP-Tekla-vn) (thử nghiệm) | |
